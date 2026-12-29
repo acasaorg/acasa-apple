@@ -4,7 +4,7 @@ The iPhone and iPad companion app: your drive, uploads, server health, alerts an
 
 ## Rules
 
-- The app is strictly Apache-2.0. Never copy AGPL code into it, not even from `acasa`, because AGPL conflicts with the app stores. It uses only the OpenAPI file and the design tokens, which are Apache-2.0.
+- The app is AGPL-3.0-or-later, like all of acasa. App stores add terms that the AGPL of somebody else doesn't allow, so code of others enters only with a licence that fits the stores, or with permission. From `acasa` it uses only the OpenAPI file and the design tokens.
 - The API client is generated from the committed `openapi.json`. Never edit it by hand.
 - Texts come from `acasa-translations`. Never write a sentence in a screen.
 - Trust exactly the certificate from the pairing code. Never accept any other self-made certificate.
